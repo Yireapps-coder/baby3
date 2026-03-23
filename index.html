@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Baby Shower de Ensueño - Enzo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-surface": "#0d0f0d",
+              "primary-fixed-dim": "#ecd46b",
+              "primary": "#6f5e00",
+              "surface-container-highest": "#e1e3de",
+              "on-surface": "#303330",
+              "tertiary-fixed": "#fe97b9",
+              "secondary-container": "#bdefbe",
+              "on-tertiary-fixed-variant": "#6d2140",
+              "on-primary-container": "#605100",
+              "on-surface-variant": "#5d605c",
+              "on-secondary": "#e9ffe6",
+              "on-tertiary": "#fff7f7",
+              "on-error": "#fff7f6",
+              "tertiary": "#974362",
+              "on-secondary-fixed-variant": "#39653f",
+              "inverse-primary": "#fee57a",
+              "on-background": "#303330",
+              "surface-variant": "#e1e3de",
+              "error-dim": "#791903",
+              "primary-dim": "#615200",
+              "outline": "#797b78",
+              "surface-dim": "#d9dbd6",
+              "secondary-dim": "#315c37",
+              "tertiary-fixed-dim": "#ee8aac",
+              "on-secondary-fixed": "#1c4825",
+              "secondary-fixed-dim": "#afe1b1",
+              "surface-container-low": "#f4f4f0",
+              "error": "#a73b21",
+              "surface-bright": "#faf9f6",
+              "error-container": "#fd795a",
+              "surface-container-lowest": "#ffffff",
+              "surface": "#faf9f6",
+              "primary-fixed": "#fbe278",
+              "on-tertiary-container": "#621837",
+              "on-primary": "#fff8eb",
+              "surface-container-high": "#e7e9e4",
+              "on-secondary-container": "#2f5b36",
+              "surface-container": "#eeeeea",
+              "on-primary-fixed-variant": "#6b5b00",
+              "background": "#faf9f6",
+              "on-primary-fixed": "#4b3f00",
+              "secondary-fixed": "#bdefbe",
+              "tertiary-dim": "#883756",
+              "secondary": "#3c6942",
+              "on-error-container": "#6e1400",
+              "outline-variant": "#b0b3ae",
+              "tertiary-container": "#fe97b9",
+              "surface-tint": "#6f5e00",
+              "on-tertiary-fixed": "#420020",
+              "primary-container": "#fbe278",
+              "inverse-on-surface": "#9d9d9a"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(251, 226, 120, 0.15) 0%, rgba(250, 249, 246, 0) 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+        }
+        .asymmetric-shape {
+            border-radius: 65% 35% 72% 28% / 30% 60% 40% 70%;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-surface overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/60 dark:bg-stone-900/60 backdrop-blur-md shadow-sm shadow-yellow-900/5">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-yellow-600 dark:text-yellow-400" style="font-variation-settings: 'FILL' 1;">baby_changing_station</span>
+<h1 class="font-serif text-2xl tracking-tight text-yellow-800 dark:text-yellow-200 font-bold">Baby Shower de Ensueño</h1>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-stone-500 hover:text-yellow-600 transition-colors font-sans text-sm tracking-widest uppercase" href="#detalles">Ubicación</a>
+<a class="text-stone-500 hover:text-yellow-600 transition-colors font-sans text-sm tracking-widest uppercase" href="#regalos">Mesa de Regalos</a>
+<a class="bg-primary-fixed text-on-primary-fixed px-6 py-2 rounded-full font-bold hover:opacity-90 transition-opacity" href="#confirmar">Confirmar</a>
+</nav>
+</div>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative px-6 py-20 md:py-32 hero-gradient overflow-hidden">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 items-center gap-12">
+<div class="z-10">
+<span class="inline-block px-4 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold uppercase tracking-widest mb-6">Próximamente</span>
+<h2 class="font-headline text-5xl md:text-7xl text-primary leading-tight mb-6">¡Baby Shower de <span class="italic text-primary-dim">Enzo</span>!</h2>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-md leading-relaxed mb-8">
+                        Un pequeño rayo de sol está por llegar a nuestras vidas. Queremos celebrar este nuevo comienzo rodeados de amor, ternura y alegría.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-gradient-to-r from-primary-fixed to-primary-container text-on-primary-fixed font-bold px-8 py-4 rounded-full shadow-lg shadow-primary/10 active:scale-95 transition-transform" href="#confirmar">¡Contar los días!</a>
+<a class="px-8 py-4 rounded-full border border-outline-variant text-primary font-medium hover:bg-surface-container transition-colors" href="#detalles">Ver Detalles</a>
+</div>
+</div>
+<div class="relative flex justify-center items-center">
+<div class="asymmetric-shape bg-primary-container w-64 h-64 md:w-96 md:h-96 absolute -z-10 opacity-40 blur-2xl"></div>
+<img alt="Baby Shower Enzo" class="rounded-xl shadow-2xl w-full max-w-md transform rotate-2 hover:rotate-0 transition-transform duration-500 border-[12px] border-white" data-alt="watercolor illustration of a cute baby elephant holding a yellow balloon among soft white clouds and stars" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwqUT4p1lo8ypH1m4KZGVO43jh48oZcrZX2fKRj4u3LyV8IgZNXkrlMYJx61cSCWXHcdwUw8sYOAJjtGHiip9lv9s9XQwiOjipSCWi06UQKPb_ZpaaO3cGFJAVLjomQkw8zqcx47KX8Kap0EUSv8zIVEk45iZqkXuTSpOpVx4bkwg07urtfmu2vmHl-nQscfmpiSDXh4Wt0Fb0_5AKrafSS_SloLGNFwx6FTsRDVsCa706I0QtDQ-fmibCtemTwzBng1a1GlGU7oI"/>
+</div>
+</div>
+</section>
+<!-- Information Bento Grid -->
+<section class="px-6 py-24 bg-surface-container-low" id="detalles">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h3 class="font-headline text-3xl md:text-4xl text-on-surface mb-4 italic">Cada detalle es amor</h3>
+<div class="h-1 w-20 bg-primary-container mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Date Card -->
+<div class="bg-surface-container-lowest p-8 rounded-lg flex flex-col items-center text-center group hover:bg-primary-container/20 transition-colors">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">calendar_today</span>
+</div>
+<h4 class="font-label text-sm uppercase tracking-widest text-on-surface-variant mb-2">Cuándo</h4>
+<p class="font-headline text-2xl text-on-surface">15 de Octubre</p>
+<p class="text-stone-500">2024</p>
+</div>
+<!-- Time Card -->
+<div class="bg-surface-container-lowest p-8 rounded-lg flex flex-col items-center text-center group hover:bg-primary-container/20 transition-colors">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">schedule</span>
+</div>
+<h4 class="font-label text-sm uppercase tracking-widest text-on-surface-variant mb-2">A qué hora</h4>
+<p class="font-headline text-2xl text-on-surface">16:00 hrs</p>
+<p class="text-stone-500">¡Te esperamos puntal!</p>
+</div>
+<!-- Location Card -->
+<div class="bg-surface-container-lowest p-8 rounded-lg flex flex-col items-center text-center group hover:bg-primary-container/20 transition-colors">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">location_on</span>
+</div>
+<h4 class="font-label text-sm uppercase tracking-widest text-on-surface-variant mb-2">Dónde</h4>
+<p class="font-headline text-2xl text-on-surface">Salón 'Girasoles'</p>
+<p class="text-stone-500">Av. de la Paz 123, Ciudad de México</p>
+</div>
+</div>
+<!-- Map Placeholder -->
+<div class="mt-12 w-full h-[400px] rounded-xl overflow-hidden shadow-sm">
+<img alt="Mapa de ubicación" class="w-full h-full object-cover" data-alt="stylized aerial map view of a pleasant garden event space with green trees and soft pastel coloring" data-location="Ciudad de México" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp1Bo_34_AiSfkwGPut4R9MNfFq41knJ7jx3Hk-CDUfvm4xC82RSShG9GnrR98gxuKkRQhkVrmLqnXE7ENHY1w_PBi8ZLVv_S6kXMWkZPL-rm0LYaZAuax2e0eDwbwOKG45J3DynD_i-k7RLajcFujniR-BUf2LTU-Fv9C-ehJ6O_Dk-tGmpGtb56Bl0a84nIrUOF2hjsH1DKJhkw6SrqTZkIXoQ40-FMugP2XtR1_pjH1Y_7jUTpbd2TfdmMVTPQmCXcnKHMWwxw"/>
+</div>
+</div>
+</section>
+<!-- Gift Registry Section -->
+<section class="px-6 py-24 bg-surface" id="regalos">
+<div class="max-w-4xl mx-auto">
+<div class="flex flex-col md:flex-row items-center gap-12 bg-white p-8 md:p-12 rounded-xl shadow-sm border border-outline-variant/10">
+<div class="flex-1">
+<h3 class="font-headline text-3xl text-primary mb-6">Mesa de Regalos</h3>
+<p class="text-on-surface-variant leading-relaxed mb-8">
+                            Tu presencia es el mejor regalo que podemos recibir. Sin embargo, si deseas obsequiarle algo a Enzo para sus primeros meses, hemos seleccionado algunas opciones:
+                        </p>
+<div class="flex flex-wrap gap-4">
+<a class="flex items-center gap-3 px-6 py-3 bg-stone-100 rounded-full hover:bg-primary-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-stone-500 group-hover:text-primary">shopping_bag</span>
+<span class="font-semibold text-on-surface">Liverpool</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 bg-stone-100 rounded-full hover:bg-primary-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-stone-500 group-hover:text-primary">package_2</span>
+<span class="font-semibold text-on-surface">Amazon Baby Registry</span>
+</a>
+</div>
+</div>
+<div class="w-full md:w-1/3">
+<img alt="Imagen del bebé Enzo" class="rounded-lg shadow-inner w-full aspect-square object-cover" data-alt="A beautiful and cute baby smiling, soft natural lighting, high quality, professional photography, baby shower aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD35TNOH8GNDzWlhYv3hedhX_eMiEB1yERb6m2MFGynZXJPggGp7Rc8kmeMrCfB9WGWQesRxzB6Ky73kBtvzgBWE_mM70Rwe-GkR9ZO6B9UXB24QN-l5l6T-IDVQyWqZE0lQsAIdjGCgNIdU4CKAC-rVXl_938sYGIEXQx_loWvfPMbSyja5yTAlWh2mgoA1WNGsM83N5rvJJTkm6nHWOy247UBXuYZcowTmvrgzPdXymZx2huUIwTIUN87GumkAP8b-zVP3NbNBJw"/>
+</div>
+</div>
+</div>
+</section>
+<!-- RSVP Form Section -->
+<section class="px-6 py-24 bg-primary-container/10" id="confirmar">
+<div class="max-w-xl mx-auto glass-card p-10 rounded-xl shadow-xl shadow-yellow-900/5">
+<div class="text-center mb-10">
+<span class="material-symbols-outlined text-5xl text-primary mb-4" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<h3 class="font-headline text-3xl text-on-surface mb-2">¡Confirma tu asistencia!</h3>
+<p class="text-on-surface-variant">Por favor, confírmanos antes del 1 de Octubre</p>
+</div>
+<form class="space-y-6">
+<div>
+<label class="block text-sm font-label text-on-surface-variant uppercase tracking-wider mb-2">Nombre Completo</label>
+<input class="w-full bg-surface-container-highest border-none rounded-md p-4 focus:ring-2 focus:ring-primary/20 transition-all placeholder:text-stone-400" placeholder="Ej. Ana García" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-sm font-label text-on-surface-variant uppercase tracking-wider mb-2">Adultos</label>
+<select class="w-full bg-surface-container-highest border-none rounded-md p-4 focus:ring-2 focus:ring-primary/20">
+<option>1</option>
+<option selected="">2</option>
+<option>3</option>
+<option>4+</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-label text-on-surface-variant uppercase tracking-wider mb-2">Niños</label>
+<select class="w-full bg-surface-container-highest border-none rounded-md p-4 focus:ring-2 focus:ring-primary/20">
+<option>0</option>
+<option>1</option>
+<option>2</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-sm font-label text-on-surface-variant uppercase tracking-wider mb-2">Mensaje para el Bebé (Opcional)</label>
+<textarea class="w-full bg-surface-container-highest border-none rounded-md p-4 h-32 focus:ring-2 focus:ring-primary/20" placeholder="Escribe tus deseos..."></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary font-bold py-4 rounded-full shadow-lg shadow-primary/20 hover:bg-primary-dim active:scale-95 transition-all" type="submit">
+                        Enviar Confirmación
+                    </button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 border-t border-stone-200/20 bg-stone-100 dark:bg-stone-950">
+<div class="flex flex-col items-center gap-6 text-center w-full px-8">
+<h5 class="font-serif text-lg text-stone-800 dark:text-stone-200 tracking-tight">Baby Shower de Enzo</h5>
+<div class="flex gap-8">
+<a class="text-stone-500 hover:text-yellow-600 font-sans text-sm tracking-widest uppercase transition-opacity" href="#detalles">Ubicación</a>
+<a class="text-stone-500 hover:text-yellow-600 font-sans text-sm tracking-widest uppercase transition-opacity" href="#regalos">Mesa de Regalos</a>
+<a class="text-stone-500 hover:text-yellow-600 font-sans text-sm tracking-widest uppercase transition-opacity" href="#confirmar">Confirmar</a>
+</div>
+<p class="font-sans text-xs tracking-widest uppercase text-stone-400 mt-4">© 2024 Con amor, ¡Gracias por acompañarnos!</p>
+</div>
+</footer>
+</body></html>
